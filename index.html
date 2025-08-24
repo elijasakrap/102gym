@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>102 Gym</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 4rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #111;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff3b3f;
+    }
+    .section {
+      padding: 50px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2.5rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Welcome to 102 Gym</h1>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>At <strong>102 Gym</strong>,ova stranica je napravljena od elijasa akrapovica za slucaj da mi neko nevijeruje ili sumlja ja sam kralj i bolji sam od tebe u cemu god si ti najbolji.</p>
+  </section>
+
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" alt="Gym Equipment">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" alt="Weights">
+      <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" alt="Cardio Machines">
+      <img src="https://images.unsplash.com/photo-1583454110550-21b42e3b9fa3" alt="Fitness Training">
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📍 put mekovica 35a, Split, Croatia</p>
+    <p style="text-align:center;">📞 +385 91 234 5678</p>
+    <p style="text-align:center;">✉️ info@102gym.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 102 Gym. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
